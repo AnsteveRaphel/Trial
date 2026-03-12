@@ -21,6 +21,7 @@ nav ul {
     list-style: none;
     padding: 10px;
     justify-content: center;
+    background-color: Violet;
 }
 
 nav ul li {
@@ -29,7 +30,6 @@ nav ul li {
 
 nav ul li a {
     color: white;
-    background-color: #555;
     text-decoration: none;
 }
 
@@ -43,6 +43,7 @@ nav ul li a {
     justify-content: center;
     gap: 20px;
     padding: 30px;
+    background-color: Pink;
 }
 
 .box {
