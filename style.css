@@ -1,12 +1,13 @@
 body {
     font-family: Arial;
+    color: Black;
     margin: 0;
     background-color: #f4f4f4;
 }
 
 header {
     background-color: #333;
-    color: white;
+    color: pink;
     text-align: center;
     padding: 20px;
 }
@@ -28,6 +29,7 @@ nav ul li {
 
 nav ul li a {
     color: white;
+    background-color: #555;
     text-decoration: none;
 }
 
